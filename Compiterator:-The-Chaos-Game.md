@@ -38,7 +38,7 @@
 * `K`: Jumble layer order
 * `<`: Decrease colour cycle depth
 * `>`: Increase colour cycle depth
-* `shift`: Toggle toggling of N and M to their broken functions in prior versions (read the instructions).
+* `shift`: Toggle toggling of N and M to their broken functions in prior versions (see instructions).
 * `enter`: Save Image (Right click the canvas and save manually if this doesn't work)
 
 ## Instructions
