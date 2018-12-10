@@ -103,7 +103,7 @@ This program completes 500 iterations a frame.
 What layers and nodes can be selected in relevance to the previously selected layers and nodes can be changed.  
 The image is coloured based on previous iterations to highlight the fractal elements of the image such as the self-similarities and symmetries.       
 
-There are three algorithms for the iteration:
+These are the algorithms for the iteration:
 1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter.     
 The parameter, based on the screen position, is mapped from the whole plane into the unit disk.
 1. The iterated point moves by a rotation of a constant complex vector towards the chosen node.
