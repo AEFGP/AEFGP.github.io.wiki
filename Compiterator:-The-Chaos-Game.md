@@ -116,7 +116,7 @@ The parameter, based on twice the screen position, is used as the exponent.
 For the last two algorithms to work the probability of the point being reset must be more than 0, adjustable via the fifth mouse-selector mode. Otherwise the point iterates away from the canvas in most cases and thus produces not much of an image.
 
 ## Credits
-Credits to whoever has contributed to the project
+Credits for contributors to the project
 
 - Andre Issa - Original Author, Sole Maintainer up to v1.7
 - Francois Gatine - Complex Arithmetic
