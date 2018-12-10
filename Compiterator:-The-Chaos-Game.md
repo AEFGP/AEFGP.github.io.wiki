@@ -118,5 +118,5 @@ For the last two algorithms to work the probability of the point being reset mus
 ## Credits
 Credits to whoever has contributed to the project
 
-Andre Issa - Original Author, Sole Maintainer up to v1.7
-Francois Gatine - Complex Arithmetic
+- Andre Issa - Original Author, Sole Maintainer up to v1.7
+- Francois Gatine - Complex Arithmetic
