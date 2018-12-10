@@ -4,6 +4,7 @@
 * [Controls](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
 * [Instructions](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
 * [Background Information](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
+* [Credits](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#credits)
 
 ## Controls
 
@@ -113,3 +114,9 @@ The parameter, based on the screen position, is mapped in the reals by an expone
 The parameter, based on twice the screen position, is used as the exponent.   
 
 For the last two algorithms to work the probability of the point being reset must be more than 0, adjustable via the fifth mouse-selector mode. Otherwise the point iterates away from the canvas in most cases and thus produces not much of an image.
+
+## Credits
+Credits to whoever has contributed to the project
+
+Andre Issa - Original Author, Sole Maintainer up to v1.7
+Francois Gatine - Complex Arithmetic
