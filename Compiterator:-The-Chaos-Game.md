@@ -1,5 +1,5 @@
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
-#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.8.1)
+#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.8.2)
 #### [Project](https://github.com/orgs/AEFGP/projects/1)
 * [Controls](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
 * [Instructions](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
