@@ -115,5 +115,5 @@ Sometimes the polynomial can escape the canvas, simply refresh the canvas or ena
 ## Credits
 Credits for contributors to the project
 
-- Andre Issa - Original Author, Sole Maintainer up to v1.7
+- Andre Issa - Original Author, Sole Maintainer up to v1.8
 - Francois Gatine - Complex Arithmetic
