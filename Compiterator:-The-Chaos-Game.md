@@ -1,5 +1,5 @@
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
-#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/compiterator_1.7)
+#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/compiterator_1.8.1)
 #### [Project](https://github.com/orgs/AEFGP/projects/1)
 * [Controls](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
 * [Instructions](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
@@ -108,7 +108,7 @@ The parameter, based on the screen position, is mapped from the whole plane into
 1. The iterated point moves by a rotation of a constant complex vector towards the chosen node.
 The parameter, based on the screen position, is mapped in the reals by an exponential and in the imaginary by a branched logarithm.
 1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter of the output of the sum of a complex expoentiation function and the chosen node.
-1. The iterated point moves to the output of a polynomial function that has the current layer as zeroes and an initial constant of the complex parameter.    
+2. The iterated point moves to the output of a polynomial function that has the current layer as zeroes and multiplied by a complex parameter.       
 
 Sometimes the polynomial can escape the canvas, simply refresh the canvas or enable the randomisation.
 
