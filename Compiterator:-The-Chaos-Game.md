@@ -1,3 +1,5 @@
+(Live Version: 1.9 Beta, Latest Release: 1.8.2, Documentation For: 1.8.2)
+
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
 #### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.8.2)
 #### [Project](https://github.com/orgs/AEFGP/projects/1)
