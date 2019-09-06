@@ -132,7 +132,7 @@ Credits for contributors to the project
 - Francois Gatine - Complex arithmetic help & constant distance idea & layer exclusion idea
 - Nicholas Gaunt - Posted something that me notice a bug in my node exclusion method
 - Frédéric Goset - Newton fractal idea
-- Fendy Sutandio - Polynomial preprocessing idea
+- Fendy Sutandio - Polynomial preprocessing idea    
 FUTURE IDEAS YET TO BE IMPLEMENTED
 - Matt Giallourakis - Colouring schema idea
 - Sander Huisman - Node relative choice array idea
