@@ -1,7 +1,7 @@
 (Live Version: 1.9, Latest Release: 1.9, Documentation For: 1.9)
 
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
-#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.8.2)
+#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.9)
 #### [Project](https://github.com/orgs/AEFGP/projects/1)
 * [Controls](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
 * [Instructions](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
