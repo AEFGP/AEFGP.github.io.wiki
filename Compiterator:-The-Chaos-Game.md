@@ -8,7 +8,7 @@
 * [Background Information](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
 * [Credits](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#credits)
 
-The name 'Compiterator' (for "Complex Iterator") is based on the fact the program uses iterations of complex functions
+The name 'Compiterator' (for "Complex Iterator") is based on the fact the program uses iterations of complex functions.
 
 ## Controls
 
@@ -115,6 +115,8 @@ This program completes 500 iterations a frame.
 
 What layers and nodes can be selected in relevance to the previously selected layers and nodes can be changed.  
 The image is coloured based on previous iterations to highlight the fractal elements of the image such as the self-similarities and symmetries.       
+
+Despite the fact the motivation for this project was to generate the chaos game, it also generates other complex iterated function systems, and uses the geometric meanings from the chaos game. For example the polynomial mode generates a polynomial which has the nodes of the current layer as its zeroes. 
 
 There are four algorithms for the iteration with sensible definitions:
 1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter.     
