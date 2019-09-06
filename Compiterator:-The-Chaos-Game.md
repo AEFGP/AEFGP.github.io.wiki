@@ -127,7 +127,7 @@ Sometimes the polynomial can escape the canvas, simply refresh the canvas or ena
 ## Credits
 Credits for contributors to the project
 
-- Andre Issa - Original Author, Sole Maintainer up to v1.8
+- Andre Issa - Original Author, Sole Maintainer up to v1.9
 - Numberphile - Made me aware of the 'Chaos Game' in the first place.
 - Francois Gatine - Complex arithmetic help & constant distance idea & layer exclusion idea
 - Nicholas Gaunt - Posted something that me notice a bug in my node exclusion method
