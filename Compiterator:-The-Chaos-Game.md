@@ -136,4 +136,4 @@ Credits for contributors to the project
 
 FUTURE IDEAS YET TO BE IMPLEMENTED
 - Matt Giallourakis - Colouring schema idea
-- Sander Huisman - Node relative choice array idea
+- Ioan Dragomir & Sander Huisman - Node relative choice array idea
