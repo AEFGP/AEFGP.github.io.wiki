@@ -8,6 +8,8 @@
 * [Background Information](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
 * [Credits](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#credits)
 
+The name 'Compiterator' (for "Complex Iterator") is based on the fact the program uses iterations of complex functions
+
 ## Controls
 
 * `space`: Toggle RENDER/EDIT modes     
