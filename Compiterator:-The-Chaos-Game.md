@@ -1,4 +1,4 @@
-(Live Version: 1.10, Latest Release: 1.10, Documentation For: 1.10)
+(Live Version: 1.11, Latest Release: 1.11, Documentation For: 1.11)
 
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
 #### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.10)
@@ -29,6 +29,10 @@ The name 'Compiterator' (for "Complex Iterator") is based on the fact the progra
 * `M`: Cycle layer exclusion
 * `H`: Jumble node order
 * `K`: Jumble layer order
+* `C`: Randomise colour settings
+* `V`: Randomise render vectors
+* `O`: Randomise iteration options
+* `P`: Randomise attractor nodes / points
 * `shift`: Toggle toggling of N and M to their broken functions in prior versions 
 * `~`: Cycle mouse-selector mode
 * `W`: Move mouse-selector point up
@@ -137,7 +141,7 @@ Sometimes the polynomial can escape the canvas, simply refresh the canvas or ena
 ## Credits
 Credits for contributors to the project
 
-- Andre Issa - Original Author, Sole Maintainer up to v1.10
+- Andre Issa - Original Author, Sole Maintainer up to v1.11
 - Numberphile - Made me aware of the 'Chaos Game' in the first place.
 - Francois Gatine - Complex arithmetic help & constant distance idea & layer exclusion idea
 - Nicholas Gaunt - Posted something that me notice a bug in my node exclusion method
