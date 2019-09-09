@@ -1,12 +1,14 @@
-(Live Version: 1.12, Latest Release: 1.12, Documentation For: 1.12)
+(Live Version: 1.12.1, Latest Release: 1.12.1, Documentation For: 1.12.1)
 
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
-#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.12)
+#### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.12.1)
 #### [Project](https://github.com/orgs/AEFGP/projects/1)
 * [Controls](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
 * [Instructions](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
 * [Background Information](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
 * [Credits](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#credits)
+
+For the zip release, open index.HTML in Chromium based browsers, this script seems to have really bad performance on other browsers.
 
 The name 'Compiterator' (for "Complex Iterator") is based on the fact the program uses iterations of complex functions. It is meant to be a geometric live interactive way to generate fractals, it is in some sense a mathematical toy.
 
@@ -35,6 +37,7 @@ The name 'Compiterator' (for "Complex Iterator") is based on the fact the progra
 * `V`: Randomise render vectors
 * `O`: Randomise iteration options
 * `P`: Randomise attractor nodes / points
+* `I`: Randomise number of layers and numbers of points
 * `shift`: Toggle toggling of N and M to their broken functions in prior versions 
 * `~`: Cycle mouse-selector mode
 * `W`: Move mouse-selector point up
@@ -122,6 +125,8 @@ The position of all the attractor nodes can be randomly set using `P`
 The other settings pertaining to the shape of the fractal can be randomly set using `O`      
 Colour settings can be randomly set using `C`      
 The location, size and rotation of the render can randomly set using `V`        
+To randomise the actual number of layers and points for each layer use `I`
+The iteration mode is not randomised by any of these settings.
 
 ## Background Information
 The chaos game involves choosing points in a probabilistic algorithm and iterating the movement by some other algorithm to the chosen point of a tracked point.   
@@ -149,7 +154,7 @@ Sometimes the polynomial can escape the canvas, simply refresh the canvas or ena
 ## Credits
 Credits for contributors to the project
 
-- Andre Issa - Original Author, Sole Maintainer up to v1.12
+- Andre Issa - Original Author, Sole Maintainer up to v1.12.1
 - Numberphile - Made me aware of the 'Chaos Game' in the first place.
 - Francois Gatine - Complex arithmetic help & constant distance idea & layer exclusion idea
 - Nicholas Gaunt - Posted something that me notice a bug in my node exclusion method
