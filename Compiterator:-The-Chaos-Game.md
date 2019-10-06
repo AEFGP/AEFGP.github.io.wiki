@@ -1,4 +1,4 @@
-(Live Version: 1.12.1, Latest Release: 1.12.1, Documentation For: 1.12.1)
+(Live Version: 1.12.2b, Latest Release: 1.12.1, Documentation For: 1.12.1)
 
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
 #### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.12.1)
