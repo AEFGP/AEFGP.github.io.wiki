@@ -60,7 +60,7 @@ The name 'Compiterator' (for "Complex Iterator") is based on the fact the progra
 * `enter`: Save Image
 
 ## Instructions
-In **edit mode** (default state):        
+In **edit mode**:        
 
    Place nodes in different layers to inform the kind of image that will be generated in render mode.   
    Use the up and down arrow keys to increase or decrease the total number of layers.   
@@ -72,7 +72,7 @@ In **edit mode** (default state):
 
 Press spacebar to move to render mode.   
 
-In **render mode**:   
+In **render mode** (default mode):   
 You can save the image in render mode using the `ENTER` key.   
 _NOTE: If your window resizes due to the downloads bar popping up it will clear the render mode but the image can still be saved._   
 
