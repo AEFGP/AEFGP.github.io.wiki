@@ -72,7 +72,7 @@ In **edit mode**:
 
 Press spacebar to move to render mode.   
 
-In **render mode** (default mode):   
+In **render mode**:   
 You can save the image in render mode using the `ENTER` key.   
 _NOTE: If your window resizes due to the downloads bar popping up it will clear the render mode but the image can still be saved._   
 
