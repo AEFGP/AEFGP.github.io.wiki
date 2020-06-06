@@ -1,4 +1,4 @@
-(Live Version: 1.12.2b, Latest Release: 1.12.1, Documentation For: 1.12.1)
+(Live Version: 1.13.0, Latest Release: 1.13.0, Documentation For: 1.13.0)
 
 #### [Open the Compiterator](https://AEFGP.github.io/compiterator/index.html)
 #### [Zip Release](https://github.com/AEFGP/AEFGP.github.io/releases/tag/1.12.1)
@@ -11,6 +11,9 @@
 For the zip release, open index.HTML in Chromium based browsers, this script seems to have really bad performance on other browsers.
 
 The name 'Compiterator' (for "Complex Iterator") is based on the fact the program uses iterations of complex functions. It is meant to be a geometric live interactive way to generate fractals, it is in some sense a mathematical toy.
+
+Press `space` twice as soon as you open it if you want to disable the automatic randomisation.
+The automatic randomisation is a half-measure so that devices that can't do keyboard or mouse input can still get some use out of the script. In the future there will hopefully be proper UI.
 
 ## Controls
 
@@ -148,13 +151,17 @@ The parameter, based on the screen position, is mapped from the whole plane into
 The parameter, based on the screen position, is mapped in the reals by an exponential and in the imaginary by a branched logarithm.
 - The iterated point moves to the output of a polynomial function that has the current layer as zeroes and multiplied by a complex parameter.    
 - The iterated point moves according to applications of Newton's method over the same polynomial function as above.
+- The iterated point moves to the incenter of a triangle composed of two adjacent nodes and a point linearly interpolated from the midpoint of the other nodes to the previous position with a complex parameter.
+The parameter is based on plain screen position but is shifted slightly.
+- The iterated point moves to a point parameterised within a triangle composed of two nodes and the previous position.
+The parameter, based on screen position, is mapped to remain within the unit square.
 
 Sometimes the polynomial can escape the canvas, simply refresh the canvas or enable the randomisation or max iterations (max iterations is enabled by default)
 
 ## Credits
 Credits for contributors to the project
 
-- Andre Issa - Original Author, Sole Maintainer up to v1.12.1
+- Andre Issa - Original Author, Sole Maintainer up to v1.13.0
 - Numberphile - Made me aware of the 'Chaos Game' in the first place.
 - Francois Gatine - Complex arithmetic help & constant distance idea & layer exclusion idea
 - Nicholas Gaunt - Posted something that me notice a bug in my node exclusion method
