@@ -8,7 +8,7 @@
 * [Background Information](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
 * [Credits](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game#credits)
 
-For the zip release, open index.HTML in Chromium based browsers, this script seems to have really bad performance on other browsers.
+For the zip release, open index.html in Chromium based browsers, this script seems to have really bad performance on other browsers.
 
 The name 'Compiterator' (for "Complex Iterator") is based on the fact the program uses iterations of complex functions. It is meant to be a geometric live interactive way to generate fractals, it is in some sense a mathematical toy.
 
