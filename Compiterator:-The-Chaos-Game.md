@@ -158,6 +158,8 @@ The parameter, based on screen position, is mapped to remain within the unit squ
 
 Sometimes the polynomial can escape the canvas, simply refresh the canvas or enable the randomisation or max iterations (max iterations is enabled by default)
 
+There are other modes in the compiterator which are broken implementations of sensible modes which are kept in because they have interesting visuals.
+
 ## Credits
 Credits for contributors to the project
 
