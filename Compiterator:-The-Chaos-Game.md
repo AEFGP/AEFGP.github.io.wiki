@@ -144,7 +144,7 @@ The image is coloured based on previous iterations to highlight the fractal elem
 
 Even though the motivation for this project was to generate the chaos game, it also generates other complex iterated function systems, and uses the geometric meanings from the chaos game. For example the polynomial mode generates a polynomial which has the nodes of the current layer as its zeroes. 
 
-There are four algorithms for the iteration with sensible definitions:
+There are algorithms for the iteration with sensible definitions:
 - The iterated point moves on a linear interpolation to the chosen node with a complex parameter.     
 The parameter, based on the screen position, is mapped from the whole plane into the unit disk.
 - The iterated point moves by a rotation of a constant complex vector towards the chosen node.
